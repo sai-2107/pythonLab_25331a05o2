@@ -1,0 +1,5 @@
+a=int(input("enter the required number a: "))
+b=int(input("enter the required number b: "))
+c=int(input("enter the required number c: "))
+print("the min of the three numbers is: ",min(a,b,c))
+print("the max of the three numbers is: ",max(a,b,c))
