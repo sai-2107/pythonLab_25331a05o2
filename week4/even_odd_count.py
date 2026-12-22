@@ -1,3 +1,4 @@
+print("helloSaiii(25331A05O2)")
 a=int(input("enter the number upto which the operation must occur: "))
 cntEven=0
 cntOdd=0
