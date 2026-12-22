@@ -1,4 +1,4 @@
-a=int(input("enter the number upto which the operation must occur"))
+a=int(input("enter the number upto which the operation must occur: "))
 cntEven=0
 cntOdd=0
 for i in range(1,a+1):
