@@ -1,3 +1,4 @@
+print("helloSaiii(25331A05O2)")
 a=int(input("enter the required number a: "))
 b=int(input("enter the required number b: "))
 c=int(input("enter the required number c: "))
